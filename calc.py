@@ -24,4 +24,4 @@ if st.button("Calculate"):
             result = num1 / num2
             st.success(f"Result: {result}")
         else:
-            st.error("Cannot divide by zero ❌")
+            st.error("Cannot divide by zero ")
